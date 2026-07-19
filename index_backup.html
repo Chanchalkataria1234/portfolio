@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanchal Kataria - AI & ML Engineer</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Custom model-viewer styling */
+        model-viewer {
+            width: 100%;
+            height: 100%;
+            background-color: transparent;
+            --poster-color: transparent;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center lg:p-6 selection:bg-blue-500/30 selection:text-blue-200 text-slate-900 bg-stone-300 pt-4 pr-4 pb-4 pl-4">
+
+    <main class="w-full max-w-[1400px] bg-[#F3F3F1] rounded-[2.5rem] shadow-2xl relative flex flex-col overflow-hidden">
+        
+        <header class="flex lg:px-12 pt-8 pr-8 pb-8 pl-8 items-center justify-between">
+            <div class="flex items-center gap-1 group cursor-pointer">
+                <div class="h-6 w-2 bg-black rounded-full transition-all group-hover:h-8"></div>
+                <div class="h-6 w-2 bg-black rounded-full transition-all group-hover:h-4"></div>
+                <div class="h-6 w-2 bg-black rounded-full transition-all group-hover:h-6"></div>
+                <span class="ml-2 font-bold tracking-widest text-sm uppercase">CK.</span>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-10">
+                <a href="#about" class="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gray-500 hover:text-black transition-colors">About</a>
+                <a href="#skills" class="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gray-500 hover:text-black transition-colors">Skills</a>
+                <a href="#projects" class="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gray-500 hover:text-black transition-colors">Projects</a>
+                <a href="#contact" class="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gray-500 hover:text-black transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="https://github.com" target="_blank" class="hidden sm:flex items-center gap-2 text-[0.7rem] font-medium uppercase tracking-widest text-gray-500 hover:text-black transition-colors px-4 py-2 rounded-full hover:bg-gray-200">
+                    GitHub <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="flex items-center gap-2 bg-[#1A1A1A] text-white text-[0.7rem] font-medium uppercase tracking-widest px-6 py-3 rounded-full hover:bg-black hover:scale-105 transition-all shadow-lg shadow-gray-300/50">
+                    LinkedIn <i data-lucide="linkedin" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[70vh]">
+            
+            <div class="relative flex flex-col justify-center px-8 pb-12 pt-4 lg:px-12 xl:px-20 z-10">
+                <p class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-gray-400 mb-6">
+                    Computer Science & AI/ML Engineering
+                </p>
+
+                <div class="relative mb-6">
+                    <h1 class="text-7xl lg:text-8xl xl:text-9xl font-semibold tracking-tighter leading-[0.85] text-[#0A0A0A]">
+                        CHANCHAL<br>KATARIA
+                    </h1>
+                    <div class="absolute -bottom-4 left-0 lg:left-2 inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-full transform -rotate-2 hover:rotate-0 transition-transform cursor-default z-20 shadow-xl">
+                        <span class="text-[0.65rem] font-bold uppercase tracking-widest">AI & Machine Learning</span>
+                    </div>
+                </div>
+
+                <div class="mt-8 max-w-lg">
+                    <h2 class="text-xl font-medium tracking-tight text-gray-900 mb-4 leading-snug">
+                        I solve complex problems using <span class="text-blue-600">artificial intelligence</span> and data-driven algorithms.
+                    </h2>
+                    
+                    <p class="text-base text-gray-500 leading-relaxed font-normal mb-8">
+                        Dedicated B.Tech (Hons.) student specializing in AI & ML. Passionate about applying academic knowledge to real-world challenges, from deep learning architectures to robust computer vision models.
+                    </p>
+                </div>
+            </div>
+
+            <div class="relative h-[50vh] lg:h-auto overflow-hidden lg:rounded-tl-[4rem] group bg-gradient-to-tr from-slate-200 to-blue-100/50">
+                
+                <div class="absolute inset-0 w-full h-full cursor-grab active:cursor-grabbing z-10">
+                    <model-viewer 
+                        src="Meshy_AI_Blue_Lace_Elegance_0411111716_texture.glb" 
+                        alt="3D Avatar of Chanchal Kataria" 
+                        auto-rotate 
+                        camera-controls
+                        rotation-per-second="30deg"
+                        interaction-prompt="none"
+                        shadow-intensity="1">
+                    </model-viewer>
+                </div>
+
+                <div class="absolute top-1/2 left-8 lg:left-12 transform -translate-y-1/2 z-20 pointer-events-none">
+                    <div class="flex items-center justify-center w-12 h-12 rounded-full border border-black/10 backdrop-blur-md text-black/80 animate-pulse">
+                        <i data-lucide="cpu" class="w-5 h-5"></i>
+                    </div>
+                </div>
+                <div class="absolute bottom-12 right-8 lg:right-12 z-20 pointer-events-none">
+                    <div class="px-4 py-2 rounded-full border border-black/10 bg-white/50 backdrop-blur-xl text-black text-[0.6rem] font-semibold uppercase tracking-widest transition-colors cursor-default">
+                        Interactive 3D
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="about" class="p-4 lg:p-8">
+            <div class="relative w-full rounded-[2rem] bg-[#08090A] border border-white/5 overflow-hidden px-6 py-20 md:px-16 md:py-28 text-center group">
+                
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-blue-600/10 blur-[120px] rounded-full pointer-events-none opacity-60 group-hover:opacity-80 transition-opacity duration-1000"></div>
+                
+                <div class="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
+                    
+                    <h3 class="text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight text-white leading-[1.15] mb-8">
+                        Passionate about <span class="text-blue-400">AI</span> and transforming <span class="text-blue-400">complex data</span> into models that solve <span class="text-blue-400">real-world problems</span>.
+                    </h3>
+
+                    <p class="text-lg md:text-2xl font-normal text-gray-400 leading-relaxed max-w-4xl mb-16">
+                        I approach every project as an opportunity to innovate: training neural networks, handling data imbalances, and deploying <span class="text-gray-200">intelligent digital solutions</span> built on deep learning and computer vision.
+                    </p>
+
+                    <div class="flex flex-col items-center gap-8">
+                        <div class="text-center">
+                            <p class="text-white font-medium text-sm tracking-wide">Chanchal Kataria</p>
+                            <p class="text-gray-500 text-[0.65rem] uppercase tracking-widest mt-1.5 font-semibold">AI & ML Engineer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="lg:px-16 xl:px-24 pt-8 pr-8 pb-20 pl-8">
+            
+            <div class="flex flex-col gap-2 mb-16">
+                <span class="text-[0.65rem] font-semibold uppercase tracking-[0.25em] text-gray-400">Portfolio</span>
+                <h2 class="text-3xl font-medium tracking-tight text-gray-900">Selected Projects</h2>
+            </div>
+
+            <div class="flex flex-col gap-24 gap-x-24 gap-y-24">
+
+                <div class="group grid grid-cols-1 lg:grid-cols-2 gap-12 xl:gap-20 items-center">
+                    <div class="aspect-square lg:aspect-[4/3] overflow-hidden flex bg-gray-200 opacity-100 w-full rounded-[2.5rem] relative shadow-inner items-center justify-center">
+                        <div class="absolute top-[-20%] left-[-20%] w-[70%] h-[70%] bg-blue-500 rounded-full blur-3xl opacity-20"></div>
+                        <div class="overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500 bg-gray-800 w-[90%] h-[90%] border-blue-600 border-8 rounded-[2rem] relative shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=800&auto=format&fit=crop" class="opacity-90 w-full h-full object-cover" alt="CNN Architecture representation">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center items-start lg:pr-12">
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">TensorFlow</span>
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">Keras</span>
+                        </div>
+                        <h3 class="text-4xl lg:text-5xl font-medium tracking-tight text-gray-900 mb-6">
+                            CNN Image Classification
+                        </h3>
+                        <p class="text-lg text-gray-500 leading-relaxed font-normal mb-8 max-w-lg">
+                            Developed a Convolutional Neural Network-based image classification model achieving over 90% accuracy across multiple selected classes from the CIFAR-10 dataset. Optimized model architecture for high predictive performance.
+                        </p>
+                        <a href="https://github.com" target="_blank" class="inline-flex items-center gap-3 bg-black text-white px-8 py-4 rounded-full text-xs font-medium uppercase tracking-widest hover:bg-gray-800 hover:scale-105 transition-all shadow-xl shadow-gray-200">
+                            <i data-lucide="github" class="w-4 h-4"></i>
+                            View Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group grid grid-cols-1 lg:grid-cols-2 gap-12 xl:gap-20 items-center">
+                    <div class="relative w-full aspect-square lg:aspect-[4/3] bg-gray-200 rounded-[2.5rem] overflow-hidden flex items-center justify-center shadow-inner">
+                        <div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-red-500 rounded-full blur-3xl opacity-20"></div>
+                        <div class="overflow-hidden transform group-hover:translate-y-[-10px] transition-transform duration-500 bg-gray-100 w-[90%] h-[85%] border-orange-600 border-8 rounded-[2.5rem] relative shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover" alt="Computer Vision representation">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center items-start lg:pr-12">
+                        <div class="flex gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">Python</span>
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">YOLOv8</span>
+                        </div>
+                        <h3 class="text-4xl lg:text-5xl font-medium tracking-tight text-gray-900 mb-6">
+                            Object Detection Framework
+                        </h3>
+                        <p class="text-lg text-gray-500 leading-relaxed font-normal mb-8 max-w-lg">
+                            Implemented an advanced image-based object detection system utilizing YOLOv8. Trained on a custom dataset featuring 11 distinct object classes to ensure highly robust and accurate real-time detection capabilities.
+                        </p>
+                        <a href="https://github.com" target="_blank" class="inline-flex items-center gap-3 bg-black text-white px-8 py-4 rounded-full text-xs font-medium uppercase tracking-widest hover:bg-gray-800 hover:scale-105 transition-all shadow-xl shadow-gray-200">
+                            <i data-lucide="github" class="w-4 h-4"></i>
+                            View Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group grid grid-cols-1 lg:grid-cols-2 gap-12 xl:gap-20 items-center">
+                    <div class="aspect-square lg:aspect-[4/3] overflow-hidden flex bg-gray-200 w-full rounded-[2.5rem] relative shadow-inner items-center justify-center">
+                        <div class="absolute top-[20%] right-[20%] w-[50%] h-[50%] bg-purple-500 rounded-full blur-3xl opacity-20"></div>
+                        <div class="overflow-hidden transform group-hover:scale-[1.02] transition-transform duration-500 flex flex-col bg-white w-[100%] h-[70%] border-gray-200 border-4 rounded-[1.5rem] relative shadow-xl">
+                            <div class="flex gap-1 bg-gray-100 h-6 border-gray-200 border-b pr-4 pl-4 gap-x-1 gap-y-1 items-center">
+                                <div class="w-2 h-2 rounded-full bg-red-400"></div><div class="w-2 h-2 rounded-full bg-yellow-400"></div><div class="w-2 h-2 rounded-full bg-green-400"></div>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover" alt="Medical Imaging concept">
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center items-start lg:pr-12">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">PyTorch</span>
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">GANs</span>
+                            <span class="px-3 py-1 bg-gray-200 text-gray-700 text-[0.6rem] uppercase tracking-widest font-bold rounded-full">Computer Vision</span>
+                        </div>
+                        <h3 class="text-4xl lg:text-5xl font-medium tracking-tight text-gray-900 mb-6">
+                            Medical Imaging DCGAN
+                        </h3>
+                        <p class="text-lg text-gray-500 leading-relaxed font-normal mb-8 max-w-lg">
+                            Addressed severe class imbalance in the LIMUC medical dataset by designing and training Deep Convolutional GAN models (DCGAN) using PyTorch. Generated synthetic data to enhance diagnostic accuracy and model robustness.
+                        </p>
+                        <a href="https://github.com" target="_blank" class="inline-flex items-center gap-3 bg-black text-white px-8 py-4 rounded-full text-xs font-medium uppercase tracking-widest hover:bg-gray-800 hover:scale-105 transition-all shadow-xl shadow-gray-200">
+                            <i data-lucide="github" class="w-4 h-4"></i>
+                            View Code
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <footer id="contact" class="flex flex-col items-center py-12 border-t border-gray-200 mt-12 bg-white rounded-b-[2.5rem]">
+            <h2 class="text-2xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-gray-500 mb-6">Open for collaboration on AI & ML projects.</p>
+            <div class="flex gap-6">
+                <a href="mailto:katariachanchal708@gmail.com" class="text-gray-600 hover:text-black flex items-center gap-2">
+                    <i data-lucide="mail" class="w-5 h-5"></i> Email
+                </a>
+                <a href="https://github.com" class="text-gray-600 hover:text-black flex items-center gap-2">
+                    <i data-lucide="github" class="w-5 h-5"></i> GitHub
+                </a>
+                <a href="https://linkedin.com" class="text-gray-600 hover:text-blue-600 flex items-center gap-2">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
+                </a>
+            </div>
+            <p class="text-gray-400 text-sm mt-8">© 2024 Chanchal Kataria. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
